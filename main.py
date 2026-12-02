@@ -10,7 +10,7 @@ import os
 
 ENTRY = """Midnight Soy-Honey Butter Toast: salty-sweet glaze, sesame crunch, 4 minutes
 
-One thick slice of white bread, four pantry staples, one craving fixed in four minutes. Melt 1 tablespoon salted butter in a pan over medium heat and fry the bread golden-crisp on both sides. Stir 1 teaspoon soy sauce into 1 teaspoon honey and pour over the hot toast: it sizzles into a sticky, salty-sweet glaze. Scatter 1 teaspoon toasted sesame seeds on top; eat at once, edges still crackling. Japanese-style umami glaze on buttered toast, no special tools, beginner friendly.
+One thick slice of white bread, four pantry staples, one craving fixed in four minutes. Melt 1 tablespoon salted butter in a pan over medium heat and fry the bread golden-crisp on both sides. Stir 1 teaspoon soy sauce into 1 teaspoon honey and pour over the hot toast: it sizzles into a sticky, salty-sweet glaze. Shower 1 teaspoon toasted sesame seeds on top; eat at once, edges still crackling. Japanese-style umami glaze on buttered toast, no special tools, beginner friendly.
 """
 
 
